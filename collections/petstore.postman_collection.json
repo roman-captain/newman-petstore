@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "d86794e4-6ce1-429a-b125-b2e927f078e6",
     "name": "PetStoreTest",
-    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you're ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "52066244",
     "_collection_link": "https://go.postman.co/collection/52066244-d86794e4-6ce1-429a-b125-b2e927f078e6?source=collection_link"
@@ -30,7 +30,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"id\": 8888,\n  \"category\": {\n    \"id\": 8888,\n    \"name\": \"dog\"\n  },\n  \"name\": \"toby\",\n  \"photoUrls\": [\n    \"string\"\n  ],\n  \"tags\": [\n    {\n      \"id\": 8888,\n      \"name\": \"greyhound\"\n    }\n  ],\n  \"status\": \"available\"\n}",
+          "raw": "{\n  \"id\": {{pet_id}},\n  \"category\": {\n    \"id\": {{pet_id}},\n    \"name\": \"dog\"\n  },\n  \"name\": \"toby\",\n  \"photoUrls\": [\n    \"string\"\n  ],\n  \"tags\": [\n    {\n      \"id\": {{pet_id}},\n      \"name\": \"greyhound\"\n    }\n  ],\n  \"status\": \"available\"\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -38,17 +38,9 @@
           }
         },
         "url": {
-          "raw": "https://petstore.swagger.io/v2/pet",
-          "protocol": "https",
-          "host": [
-            "petstore",
-            "swagger",
-            "io"
-          ],
-          "path": [
-            "v2",
-            "pet"
-          ]
+          "raw": "{{base_url}}/pet",
+          "host": ["{{base_url}}"],
+          "path": ["pet"]
         }
       },
       "response": []
@@ -86,18 +78,9 @@
           }
         },
         "url": {
-          "raw": "https://petstore.swagger.io/v2/pet/8888",
-          "protocol": "https",
-          "host": [
-            "petstore",
-            "swagger",
-            "io"
-          ],
-          "path": [
-            "v2",
-            "pet",
-            "8888"
-          ]
+          "raw": "{{base_url}}/pet/{{pet_id}}",
+          "host": ["{{base_url}}"],
+          "path": ["pet", "{{pet_id}}"]
         }
       },
       "response": []
@@ -124,7 +107,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\n    \"id\": 8888,\n    \"category\": {\n        \"id\": 8888,\n        \"name\": \"dog\"\n    },\n    \"name\": \"bobik\",\n    \"photoUrls\": [\n        \"string\"\n    ],\n    \"tags\": [\n        {\n            \"id\": 8888,\n            \"name\": \"greyhound\"\n        }\n    ],\n    \"status\": \"sold\"\n}",
+          "raw": "{\n    \"id\": {{pet_id}},\n    \"category\": {\n        \"id\": {{pet_id}},\n        \"name\": \"dog\"\n    },\n    \"name\": \"bobik\",\n    \"photoUrls\": [\n        \"string\"\n    ],\n    \"tags\": [\n        {\n            \"id\": {{pet_id}},\n            \"name\": \"greyhound\"\n        }\n    ],\n    \"status\": \"sold\"\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -132,17 +115,9 @@
           }
         },
         "url": {
-          "raw": "https://petstore.swagger.io/v2/pet",
-          "protocol": "https",
-          "host": [
-            "petstore",
-            "swagger",
-            "io"
-          ],
-          "path": [
-            "v2",
-            "pet"
-          ]
+          "raw": "{{base_url}}/pet",
+          "host": ["{{base_url}}"],
+          "path": ["pet"]
         }
       },
       "response": []
@@ -180,18 +155,9 @@
           }
         },
         "url": {
-          "raw": "https://petstore.swagger.io/v2/pet/8888",
-          "protocol": "https",
-          "host": [
-            "petstore",
-            "swagger",
-            "io"
-          ],
-          "path": [
-            "v2",
-            "pet",
-            "8888"
-          ]
+          "raw": "{{base_url}}/pet/{{pet_id}}",
+          "host": ["{{base_url}}"],
+          "path": ["pet", "{{pet_id}}"]
         }
       },
       "response": []
@@ -218,23 +184,14 @@
         "header": [
           {
             "key": "api-key",
-            "value": "special-key",
+            "value": "{{api_key}}",
             "type": "text"
           }
         ],
         "url": {
-          "raw": "https://petstore.swagger.io/v2/pet/8888",
-          "protocol": "https",
-          "host": [
-            "petstore",
-            "swagger",
-            "io"
-          ],
-          "path": [
-            "v2",
-            "pet",
-            "8888"
-          ]
+          "raw": "{{base_url}}/pet/{{pet_id}}",
+          "host": ["{{base_url}}"],
+          "path": ["pet", "{{pet_id}}"]
         }
       },
       "response": []
@@ -272,18 +229,9 @@
           }
         },
         "url": {
-          "raw": "https://petstore.swagger.io/v2/pet/8888",
-          "protocol": "https",
-          "host": [
-            "petstore",
-            "swagger",
-            "io"
-          ],
-          "path": [
-            "v2",
-            "pet",
-            "8888"
-          ]
+          "raw": "{{base_url}}/pet/{{pet_id}}",
+          "host": ["{{base_url}}"],
+          "path": ["pet", "{{pet_id}}"]
         }
       },
       "response": []

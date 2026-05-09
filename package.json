@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Petstore API tests using Newman (Postman collection runner)",
   "scripts": {
-    "test": "newman run collections/petstore.postman_collection.json",
-    "test:report": "newman run collections/petstore.postman_collection.json -r htmlextra --reporter-htmlextra-export reports/report.html"
+    "test": "newman run collections/petstore.postman_collection.json --environment environments/petstore.env.json",
+    "test:report": "newman run collections/petstore.postman_collection.json --environment environments/petstore.env.json -r htmlextra --reporter-htmlextra-export reports/report.html"
   },
   "license": "ISC",
   "devDependencies": {

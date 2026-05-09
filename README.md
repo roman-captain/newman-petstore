@@ -12,6 +12,7 @@ API tests for Petstore using Newman (Postman collection runner).
 
 - `.github/workflows/newman.yml` - CI pipeline
 - `collections/` - Postman collection
+- `environments/petstore.env.example.json` - environment template
 - `reports/` - HTML reports (local only, gitignored)
 - `package.json` - scripts and dependencies
 
@@ -28,32 +29,21 @@ API tests for Petstore using Newman (Postman collection runner).
 
 ## How to Run
 
-Install dependencies:
-
 ```bash
 npm install
-```
-
-Run tests in terminal:
-
-```bash
 npm test
 ```
 
-Run tests with HTML report:
+Run with HTML report:
 
 ```bash
 npm run test:report
 ```
 
-Open report:
-
-```
-reports/report.html
-```
-
 ## CI/CD
 
 Tests run automatically on every push to main branch via GitHub Actions.
+
+Secrets `BASE_URL` and `API_KEY` are passed via GitHub Secrets.
 
 HTML report is saved as an artifact and available for download from the Actions tab.
